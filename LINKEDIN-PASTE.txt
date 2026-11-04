@@ -3,14 +3,14 @@ LINKEDIN — COPY / PASTE
 
 HEADLINE (≤220 chars)
 ---------------------
-Developer Intern @ KaryaUp (SaaS) & 13 UTOPIA (Agency) | Full Stack · AI Engineering Student | FormX · AIA · Navkar · OpenBridge Runner-Up
+Full Stack Developer @ KaryaUp (SaaS) & 13 UTOPIA (Agency) | AI Engineering Student | FormX · AIA · Navkar · OpenBridge Runner-Up
 
 
 ABOUT
 -----
 I'm a third-year B.Tech Artificial Intelligence student at Gandhinagar Institute of Technology (2024–2028).
 
-I work as a dual Developer Intern under one organization:
+I engineer and ship software across two core tracks under one organization:
 • KaryaUp — company SaaS product. Joined an existing marketing MVP in July 2026 and became the primary engineering contributor on the website (~96% of post-join commits), shipping Analytics HQ, S3/CloudFront media, Vercel migration, KAI productionization, geo pricing, and SPA SEO.
 • 13 UTOPIA — digital agency. Built FormX, AIA, and Navkar client platforms from scratch and shipped the agency portal.
 
@@ -22,25 +22,25 @@ Portfolio: https://portfolio-poojan.vercel.app
 GitHub: https://github.com/Poojan2107
 Email: poojanshrivastav21@gmail.com
 
-Open to software engineering internships and full-time conversations.
+Open to full-stack engineering and product-focused conversations.
 
 
 FEATURED / EXPERIENCE TITLES (if editing Experience)
 ----------------------------------------------------
-1) Developer Intern (Dual Track) — KaryaUp / 13 UTOPIA · 2026 – Present
+1) Full Stack Developer (Dual Track) — KaryaUp / 13 UTOPIA · 2026 – Present
 2) Co-Founder & Product Engineer — Oneverce (College Side Hustle) · 2026 – Present
 
 
 EXPERIENCE BULLETS — KARYAUP / 13 UTOPIA
 ---------------------------------------
-• Dual internship: KaryaUp SaaS product engineering + 13 UTOPIA agency client delivery.
+• Dual track: KaryaUp SaaS product engineering + 13 UTOPIA agency client delivery.
 • KaryaUp: joined Jul 2026 on an existing website MVP; became primary engineering contributor (~96% post-join). Built Analytics HQ, S3/CloudFront media, Vercel SPA migration; productionized KAI, homepage, geo pricing, and SPA SEO.
 • 13 UTOPIA: built FormX, AIA, and Navkar from scratch; shipped the 13 UTOPIA agency portal.
 
 
 EXPERIENCE BULLETS — ONEVERCE
 -----------------------------
-• College freelancing venture with a friend (separate from internship): shipped Travebie (travebie.com) with a 19-intent AI engine and 18 chat card UI components.
+• College freelancing venture with a friend: shipped Travebie (travebie.com) with a 19-intent AI engine and 18 chat card UI components.
 • Added Playwright E2E coverage and PWA offline caching with a React Native admin companion.
 
 

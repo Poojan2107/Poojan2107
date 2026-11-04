@@ -1,8 +1,8 @@
 # Poojan Shrivastav
 
-**Full Stack Developer · AI Engineering Student · Dual Intern**
+**Full Stack Developer · AI Engineering Student · Product Engineer**
 
-Third-year B.Tech Artificial Intelligence student at [Gandhinagar Institute of Technology](https://www.git.org.in/) (2024–2028). Shipping production software across a dual internship — **KaryaUp** (company SaaS) and **13 UTOPIA** (digital agency) — plus a college freelancing side hustle.
+Third-year B.Tech Artificial Intelligence student at [Gandhinagar Institute of Technology](https://www.git.org.in/) (2024–2028). Shipping production software across **KaryaUp** (company SaaS) and **13 UTOPIA** (digital agency) — plus independent freelance product delivery.
 
 [Portfolio](https://portfolio-poojan.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/poojanshrivastav21/) · [Email](mailto:poojanshrivastav21@gmail.com)
 
@@ -12,9 +12,9 @@ Third-year B.Tech Artificial Intelligence student at [Gandhinagar Institute of T
 
 | Track | Role | Focus |
 | --- | --- | --- |
-| **KaryaUp** | Developer Intern · SaaS | Primary web contributor (~96% post-join commits). Analytics HQ, S3/CloudFront, Vercel, KAI, geo pricing, SPA SEO |
-| **13 UTOPIA** | Developer Intern · Agency | Built **FormX**, **AIA**, and **Navkar** from scratch; shipped the [agency portal](https://13-utopia.vercel.app/) |
-| **Oneverce** | College side hustle | [Travebie](https://www.travebie.com/) — AI travel platform (delivered; access paused pending client payment) |
+| **KaryaUp** | Full Stack Developer · SaaS | Primary web contributor (~96% post-join commits). Analytics HQ, S3/CloudFront, Vercel, KAI, geo pricing, SPA SEO |
+| **13 UTOPIA** | Full Stack Developer · Agency | Built **FormX**, **AIA**, and **Navkar** from scratch; shipped the [agency portal](https://13-utopia.vercel.app/) |
+| **Oneverce** | College side hustle | [Travebie](https://www.travebie.com/) — AI travel platform with intent-based planner, structured chat, and PWA |
 | **OpenBridge** | Hackathon | Runner-Up — Build With AI Ahmedabad · [live](https://openbridge-in.vercel.app/) |
 
 ---
