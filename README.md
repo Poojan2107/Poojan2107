@@ -1,6 +1,6 @@
 # Poojan Shrivastav
 
-**Full Stack Developer · AI Engineering Student · Product Engineer**
+**Full Stack Developer · AI Engineering Student**
 
 Third-year B.Tech Artificial Intelligence student at [Gandhinagar Institute of Technology](https://www.git.org.in/) (2024–2028). Shipping production software across **KaryaUp** (company SaaS) and **13 UTOPIA** (digital agency) — plus independent freelance product delivery.
 
@@ -39,10 +39,10 @@ Third-year B.Tech Artificial Intelligence student at [Gandhinagar Institute of T
 
 ## Focus
 
-- Production full-stack & product engineering
+- Production full-stack development & web applications
 - AI / LLM features that survive real users (streaming, fallbacks, evaluation)
 - System design, DSA, and deeper storage/infra ownership
-- Product-based software engineering opportunities
+- Software engineering opportunities
 
 ---
 

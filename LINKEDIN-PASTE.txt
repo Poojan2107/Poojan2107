@@ -22,18 +22,18 @@ Portfolio: https://portfolio-poojan.vercel.app
 GitHub: https://github.com/Poojan2107
 Email: poojanshrivastav21@gmail.com
 
-Open to full-stack engineering and product-focused conversations.
+Open to full-stack engineering and software development conversations.
 
 
 FEATURED / EXPERIENCE TITLES (if editing Experience)
 ----------------------------------------------------
 1) Full Stack Developer (Dual Track) — KaryaUp / 13 UTOPIA · 2026 – Present
-2) Co-Founder & Product Engineer — Oneverce (College Side Hustle) · 2026 – Present
+2) Co-Founder & Full Stack Developer — Oneverce (College Side Hustle) · 2026 – Present
 
 
 EXPERIENCE BULLETS — KARYAUP / 13 UTOPIA
 ---------------------------------------
-• Dual track: KaryaUp SaaS product engineering + 13 UTOPIA agency client delivery.
+• Dual track: KaryaUp SaaS web engineering + 13 UTOPIA agency client delivery.
 • KaryaUp: joined Jul 2026 on an existing website MVP; became primary engineering contributor (~96% post-join). Built Analytics HQ, S3/CloudFront media, Vercel SPA migration; productionized KAI, homepage, geo pricing, and SPA SEO.
 • 13 UTOPIA: built FormX, AIA, and Navkar from scratch; shipped the 13 UTOPIA agency portal.
 
