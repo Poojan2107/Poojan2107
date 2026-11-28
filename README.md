@@ -2,7 +2,7 @@
 
 **Full Stack Developer · AI Engineering Student**
 
-Third-year B.Tech Artificial Intelligence student at [Gandhinagar Institute of Technology](https://www.git.org.in/) (2024–2028). Full Stack Developer working across **KaryaUp** (company SaaS) and **13 UTOPIA** (digital agency).
+Third-year B.Tech Artificial Intelligence student at [Gandhinagar Institute of Technology](https://www.git.org.in/) (2024–2028). Full Stack Developer working across **KaryaUp** and **13 UTOPIA**.
 
 [Portfolio](https://portfolio-poojan.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/poojanshrivastav21/) · [Email](mailto:poojanshrivastav21@gmail.com)
 
