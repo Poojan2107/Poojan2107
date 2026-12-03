@@ -2,4 +2,4 @@
 
 **Developer** @ KaryaUP & 13 UTOPiA
 
-I build.
+Entwickler :)
