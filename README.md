@@ -1,5 +1,5 @@
 # Poojan P. Shrivastav
 
-**Developer** @ KaryaUP & 13 UTOPiA
+**Developer** @ KaryaUp & 13UTOPiA
 
 Entwickler :)
